@@ -1,11 +1,12 @@
-## Wirestork
+Wirestork: GCC travel ban checks and background verification
 
-Wirestork is a GCC-focused legal intelligence and background verification platform covering the UAE, Saudi Arabia and Qatar.
+Wirestork is a legal intelligence and background verification platform covering the UAE, Saudi Arabia and Qatar.
 
-**What we help with**
+UAE travel ban check
+Saudi travel ban check
+GCC travel ban check
+UAE police and court case check
+GCC background checks
+Sanctions screening
 
-- Travel ban checks
-- Background verification
-- Legal intelligence
-
-**Website:** [wirestork.com](https://wirestork.com)
+wirestork.com
